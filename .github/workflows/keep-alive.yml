@@ -5,8 +5,8 @@ name: Keep RononBot Alive — Layer 1 (every 5min)
 # Single Render URL (no secondary) — RononBot has one instance.
 
 on:
-  schedule:
-    - cron: '*/5 * * * *'
+  # schedule disabled 2026-12-07 (user requested all SaveContentAtlas/RononBot crons off)
+  # - cron: '*/5 * * * *'
   workflow_dispatch:
 
 jobs:
